@@ -9,7 +9,7 @@ Creation of training data sets ongoing.
 Total Workflow
 
 * Identification of phenomena to be identified - Completed
-* [[Creation of training data sets for phenomena|nameofwikipage]] - Currently ongoing
+* [[Creation of training data sets for phenomena|Creation of simulated data sets]] - Currently ongoing
 * Cross-testing of feature sets and ML approaches
 * Optimisation of selected ML method(s)
 * Testing on sample of XMM SSC
