@@ -1,9 +1,10 @@
 Welcome to the XMLPro wiki!
 
-This package is designed to support the detection of transient X-ray phenomena in detections of astrophysical phenomena.
+This package is designed to support the python code XMLPro, a module designed to enable the detection of transient X-ray phenomena in X-ray observational data.
 
 Current Status:
 Creation of training data sets ongoing.
+Testing of simulated training data for QPE and QPO phenomena and cross-comparison with real testing data sample.
 
 
 Total Workflow
