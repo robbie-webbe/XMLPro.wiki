@@ -14,3 +14,9 @@ Steps to lightcurve generation:
 5. The phenomenon of interest is imposed (if necessary) on the soft and/or hard bands.
 6. The lightcurves are poissonianly sampled to mimic the effects of Poisson noise.
 7. Output files are saved.
+
+Specific details as to the creation of simulated lightcurves for the individual phenomena are linked below.
+
+* Quasi-Periodic Eruptions
+* Quasi-Periodic Oscillations
+* Cataclysmic Variables
