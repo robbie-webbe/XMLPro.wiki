@@ -17,6 +17,12 @@ Steps to lightcurve generation:
 
 Specific details as to the creation of simulated lightcurves for the individual phenomena are linked below.
 
-* Quasi-Periodic Eruptions
-* Quasi-Periodic Oscillations
-* Cataclysmic Variables
+* Quasi-Periodic Eruption
+* Quasi-Periodic Oscillation
+* Cataclysmic Variable
+* Tidal Disruption Event
+* Eclipsing Binarie
+* Isolated Flare
+* Gamma Ray Burst afterglow
+* Type-1 X-ray Burst
+* Poisson Noise
