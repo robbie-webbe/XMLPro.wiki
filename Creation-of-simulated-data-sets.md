@@ -15,9 +15,11 @@ Steps to lightcurve generation:
 6. The lightcurves are poissonianly sampled to mimic the effects of Poisson noise.
 7. Output files are saved.
 
+***
+
 Specific details as to the creation of simulated lightcurves for the individual phenomena are linked below.
 
-* Quasi-Periodic Eruption
+* [Quasi-Periodic Eruption](https://github.com/robbie-webbe/XMLPro/wiki/Simulated-lightcurves-%E2%80%90-Quasi%E2%80%90Periodic-Eruptions)
 * Quasi-Periodic Oscillation
 * Cataclysmic Variable
 * Tidal Disruption Event
