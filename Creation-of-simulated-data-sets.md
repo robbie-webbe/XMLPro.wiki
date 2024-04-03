@@ -20,7 +20,7 @@ Steps to lightcurve generation:
 Specific details as to the creation of simulated lightcurves for the individual phenomena are linked below.
 
 * [Quasi-Periodic Eruption](https://github.com/robbie-webbe/XMLPro/wiki/Simulated-lightcurves-%E2%80%90-Quasi%E2%80%90Periodic-Eruptions)
-* Quasi-Periodic Oscillation
+* [Quasi-Periodic Oscillation](https://github.com/robbie-webbe/XMLPro/wiki/Simulated-Lightcurves-%E2%80%90-Quasi%E2%80%90Periodic-Oscillations)
 * Cataclysmic Variable
 * Tidal Disruption Event
 * Eclipsing Binarie
