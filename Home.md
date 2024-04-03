@@ -11,7 +11,8 @@ Total Workflow
 
 * Identification of phenomena to be identified - Completed
 * [[Creation of training data sets for phenomena|Creation of simulated data sets]] - Currently ongoing
-* Cross-testing of feature sets and ML approaches
+* [[Creation of feature sets|Features]]
+* [[Cross-testing of feature sets and ML approaches|Machine Learning Approaches]]
 * Optimisation of selected ML method(s)
 * Testing on sample of XMM SSC
 * Roll-out to full XMM SSC
