@@ -3,12 +3,12 @@ For the task of classifying these lightcurves we will be using a series of 42 fe
 These features are also selected in order to attempt to reduce the computational load during their calculation, such that they can be determined quickly for detections in new observations on an ongoing basis. The features are listed below:
 
 
-* Proportion of time bins where the count rate is greater than mean - 5/4/3/2/1 * sigma
-* Proportion of time bins where the count rate is greater than mean + 1/2/3/4/5 sigma
-* Proportion of time bins where the count rate is within mean +/- 1/2/3/4/5 sigma
+* Proportion of time bins where the count rate is greater than mean - 5/4/3/2/1 * sigma (Features 1-5)
+* Proportion of time bins where the count rate is greater than mean + 1/2/3/4/5 sigma (feat. 6-10)
+* Proportion of time bins where the count rate is within mean +/- 1/2/3/4/5 sigma (feat. 11-15)
 
-* Interquartile range / sigma
-* sigma / range
-* IQR / range
-* Proportional position of the LQ/Median/UQ within the range
-* LQ/Median/UQ - mean / sigma
+* Interquartile range / sigma (feat. 16)
+* sigma / range (feat. 17)
+* IQR / range (feat. 18)
+* Proportional position of the LQ/Median/UQ within the range (feat. 19-21)
+* LQ/Median/UQ - mean / sigma (feat. 22-24)
