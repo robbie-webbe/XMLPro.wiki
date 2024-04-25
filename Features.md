@@ -14,30 +14,30 @@ These features are also selected in order to attempt to reduce the computational
 * Maximum absolute difference between consecutive points / sigma (feat. 25)
 * Kurtosis (feat. 26)
 * Skew (feat. 27)
-* Robust median statistic (feat. 28) *
+* Robust median statistic (feat. 28) ^
 * Median Absolute Deviation / sigma (feat. 29)
 * Reverse Cross-correlation normalised by sigma (feat. 30)
 * Autocorrelation peak beyond the first zero (feat. 31)
-* Consecutive same-sign deviation proportion (feat. 32) *
+* Consecutive same-sign deviation proportion (feat. 32) ^
 * Consecutive same-sign difference deviation proportion (feat. 33)
 * Lomb-Scargle periodogram peak (feat. 34) **
 * Reduced chi-square against a constant value (feat. 35)
-* Normalised excess variance (feat. 36) *
-* Number of peaks from Bayesian block analysis / number of data points (feat. 37) ***
+* Normalised excess variance (feat. 36) ^
+* Number of peaks from Bayesian block analysis / number of data points (feat. 37) #
 * Amplitude of largest Bayesian flare / sigma (feat. 38)
 * Anderson-Darling test (feat. 39)
-* S_B variability detection statistic (feat. 40) *
-* Von Neumann ratio (feat. 41) *
-* Excess Abbe value (feat. 42) *
+* S_B variability detection statistic (feat. 40) ^
+* Von Neumann ratio (feat. 41) ^
+* Excess Abbe value (feat. 42) ^
 
 ***
 
-References \n
+References
 
- *   Comparative performance of selected variability detection techniques in photometric time series, Sokolovsky, K.V., et al., 2017, <https://ui.adsabs.harvard.edu/abs/2017MNRAS.464..274S/abstract>
+ ^   Comparative performance of selected variability detection techniques in photometric time series, Sokolovsky, K.V., et al., 2017, <https://ui.adsabs.harvard.edu/abs/2017MNRAS.464..274S/abstract>
  
  **  Least-Squares Frequency Analysis of Unequally Spaced Data, Lomb, N.R., 1976, <https://ui.adsabs.harvard.edu/abs/1976Ap%26SS..39..447L/abstract>
 
- *** Studies in Astronomical Time Series Analysis. V. Bayesian Blocks, a New Method to Analyze Structure in Photon Counting Data, Scargle, J., 1998, <https://ui.adsabs.harvard.edu/abs/1998ApJ...504..405S/abstract>
+ # Studies in Astronomical Time Series Analysis. V. Bayesian Blocks, a New Method to Analyze Structure in Photon Counting Data, Scargle, J., 1998, <https://ui.adsabs.harvard.edu/abs/1998ApJ...504..405S/abstract>
 
 
