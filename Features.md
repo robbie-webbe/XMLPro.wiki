@@ -23,7 +23,7 @@ These features are also selected in order to attempt to reduce the computational
 * Lomb-Scargle periodogram peak (feat. 34) **
 * Reduced chi-square against a constant value (feat. 35)
 * Normalised excess variance (feat. 36) ^
-* Number of peaks from Bayesian block analysis / number of data points (feat. 37) #
+* Number of peaks from Bayesian block analysis / number of data points (feat. 37) @
 * Amplitude of largest Bayesian flare / sigma (feat. 38)
 * Anderson-Darling test (feat. 39)
 * S_B variability detection statistic (feat. 40) ^
@@ -38,6 +38,6 @@ References
  
  **  Least-Squares Frequency Analysis of Unequally Spaced Data, Lomb, N.R., 1976, <https://ui.adsabs.harvard.edu/abs/1976Ap%26SS..39..447L/abstract>
 
- # Studies in Astronomical Time Series Analysis. V. Bayesian Blocks, a New Method to Analyze Structure in Photon Counting Data, Scargle, J., 1998, <https://ui.adsabs.harvard.edu/abs/1998ApJ...504..405S/abstract>
+ @ Studies in Astronomical Time Series Analysis. V. Bayesian Blocks, a New Method to Analyze Structure in Photon Counting Data, Scargle, J., 1998, <https://ui.adsabs.harvard.edu/abs/1998ApJ...504..405S/abstract>
 
 
