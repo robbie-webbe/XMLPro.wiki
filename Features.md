@@ -30,10 +30,9 @@ These features are also selected in order to attempt to reduce the computational
 * Von Neumann ratio (feat. 41) *
 * Excess Abbe value (feat. 42) *
 
-
-References
-
 ***
+
+References \n
 
  *   Comparative performance of selected variability detection techniques in photometric time series, Sokolovsky, K.V., et al., 2017, <https://ui.adsabs.harvard.edu/abs/2017MNRAS.464..274S/abstract>
  
