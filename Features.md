@@ -4,11 +4,15 @@ These features are also selected in order to attempt to reduce the computational
 
 
 1 - 5. Proportion of time bins where the count rate is greater than mean - 5/4/3/2/1 * sigma
+
 6 - 10. Proportion of time bins where the count rate is greater than mean + 1/2/3/4/5 sigma
+
 11 - 15. Proportion of time bins where the count rate is within mean +/- 1/2/3/4/5 sigma
 
 16. Interquartile range / sigma
 17. sigma / range
 18. IQR / range
+
 19 - 21. Proportional position of the LQ/Median/UQ within the range
+
 22 - 24. LQ/Median/UQ - mean / sigma
