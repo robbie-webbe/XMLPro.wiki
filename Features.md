@@ -32,8 +32,9 @@ These features are also selected in order to attempt to reduce the computational
 
 
 References
+
  *    
- **  
+ **  Least-Squares Frequency Analysis of Unequally Spaced Data, Lomb, N.R., 1976, <https://ui.adsabs.harvard.edu/abs/1976Ap%26SS..39..447Lt>
  *** Studies in Astronomical Time Series Analysis. V. Bayesian Blocks, a New Method to Analyze Structure in Photon Counting Data, Scargle, J., 1998, <https://ui.adsabs.harvard.edu/abs/1998ApJ...504..405S>
 
 
