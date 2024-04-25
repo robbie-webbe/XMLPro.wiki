@@ -3,7 +3,7 @@ Quasi-Periodic Eruptions (QPEs) are a novel phenomenon in X-ray astronomy having
 We simulate QPE lightcurves as follows:
 
 * Baseline lightcurves are simulated with lengths of 120ks, and time binning of 250s.
-* Lightcurves are simulated with underlying power spectra with indices of 2.06 in the soft band, and 1.77 in the hard band with random samples selected with a sigma of 0.01.
+* Lightcurves are simulated with underlying power spectra with indices of 2.06 in the soft band, and 1.77 in the hard band with random samples selected with a sigma of 0.01 ([Gonzalez-Martin et al., 2012](https://ui.adsabs.harvard.edu/abs/2012A%26A...544A..80G/abstract)).
 * The hard band lightcurves are diminished by a factor of a random uniform value between 0 and 1 to reflect that QPE sources tend to have softer spectra.
 * Eruption profiles are randomly sampled for amplitude, duration and duty cycle from exponentially modified normal distributions based on observed values.
 * The eruption profile is applied to the soft band lightcurve only.
