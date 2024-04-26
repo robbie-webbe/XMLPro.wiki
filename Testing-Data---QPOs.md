@@ -24,12 +24,21 @@ Mrk 766
 
 
 MCG-06-30-15
+* [0029740101: 1](http://xmm-catalog.irap.omp.eu/detection/100297401010001)
+* [0029740701: 1](http://xmm-catalog.irap.omp.eu/detection/100297407010001)
+* [0029740801: 1](http://xmm-catalog.irap.omp.eu/detection/100297408010001)
+* [0111570101: 1](http://xmm-catalog.irap.omp.eu/detection/101115701010001)
+* [0111570201: 1](http://xmm-catalog.irap.omp.eu/detection/101115702010001)
+* [0693781201: 1](http://xmm-catalog.irap.omp.eu/detection/106937812010001)
+* [0693781301: 1](http://xmm-catalog.irap.omp.eu/detection/106937813010001)
+* [0693781401: 1](http://xmm-catalog.irap.omp.eu/detection/106937814010001)
 
 
 
 MS 2254.9-3712
 * [0205390101: 1](http://xmm-catalog.irap.omp.eu/detection/102053901010001)
-* [0748391001: 1](http://xmm-catalog.irap.omp.eu/detection/107483910010001) ?
+* [0748391001: 1](http://xmm-catalog.irap.omp.eu/detection/107483910010001)
+
 
 
 2XMM J123103.2+110648
