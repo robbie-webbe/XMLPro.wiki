@@ -1,0 +1,59 @@
+This page lists the sample of observational data specifically selected for the validation of the quasi-periodic eruption classifier. These samples are taken from the known QPE sources and list the observations and source numbers within those observations related to these objects. Those observations which form a part of this sample as observations of known QPE sources, but do not contain QPEs are marked as ^.
+
+
+***
+
+Observation ID: Source Number
+
+
+GSN 069
+* 0657820101: 1 ^
+* 0740960101: 1 ^
+* 0823680101: 1
+* 0831790701: 1
+* 0851180401: 1
+* 0864330101: 1
+* 0864330201: 1 ^
+* 0864330301: 1 ^
+* 0864330401: 1 ^
+* 0884970101: 1 ^
+* 0884970201: 1 ^
+* 0913390201: 1
+* 0914790101: 1
+* 0914790201: 1
+* 0914790301: 1
+* 0914790401: 1
+* 0914790501: 1
+* 0914790601: 1
+* 0914790701: 1
+* 0914790801: 1
+* 0914790901: 1
+* 0914791001: 1
+* 0914791101: 1
+* 0914791201: 1
+* 0914791301: 1
+* 0914791401: 1
+* 0914791501: 1
+* 0914791601: 1
+* 0914791701: 1
+* 0914791801: 1
+* 0914791901: 1
+
+
+
+RX J1301.9+2747
+*
+
+
+
+
+eRO-QPE1
+
+
+
+
+eRO-QPE2
+
+
+
+
