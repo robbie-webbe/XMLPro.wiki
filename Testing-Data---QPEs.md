@@ -18,7 +18,7 @@ GSN 069
 * [0864330401: 1 ^](http://xmm-catalog.irap.omp.eu/detection/108643304010001)
 * [0884970101: 1 ^](http://xmm-catalog.irap.omp.eu/detection/108849701010001)
 * [0884970201: 1 ^](http://xmm-catalog.irap.omp.eu/detection/108849702010001)
-* 0913390201: 1
+* 0913990201: 1
 * 0914790101: 1
 * 0914790201: 1
 * 0914790301: 1
