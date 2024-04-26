@@ -45,8 +45,11 @@ GSN 069
 
 
 RX J1301.9+2747
-*
-
+* [0124710801: 1](http://xmm-catalog.irap.omp.eu/detection/101247108010001)
+* [0851180501: 1](http://xmm-catalog.irap.omp.eu/detection/108511805010001)
+* [0864560101: 1](http://xmm-catalog.irap.omp.eu/detection/108645601010001)
+* 0904640201: 1
+* 0904640301: 1 ^
 
 
 
