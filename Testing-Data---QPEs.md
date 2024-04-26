@@ -8,16 +8,16 @@ Observation ID: Source Number
 
 GSN 069
 * [0657820101: 1 ^](http://xmm-catalog.irap.omp.eu/detection/106578201010001)
-* 0740960101: 1 ^
-* 0823680101: 1
-* 0831790701: 1
-* 0851180401: 1
-* 0864330101: 1
-* 0864330201: 1 ^
-* 0864330301: 1 ^
-* 0864330401: 1 ^
-* 0884970101: 1 ^
-* 0884970201: 1 ^
+* [0740960101: 1 ^](http://xmm-catalog.irap.omp.eu/detection/107409601010001)
+* [0823680101: 1](http://xmm-catalog.irap.omp.eu/detection/108236801010001)
+* [0831790701: 1](http://xmm-catalog.irap.omp.eu/detection/108317907010001)
+* [0851180401: 1](http://xmm-catalog.irap.omp.eu/detection/108511804010001)
+* [0864330101: 1](http://xmm-catalog.irap.omp.eu/detection/108643301010001)
+* [0864330201: 1 ^](http://xmm-catalog.irap.omp.eu/detection/108643302010001)
+* [0864330301: 1 ^](http://xmm-catalog.irap.omp.eu/detection/108643303010001)
+* [0864330401: 1 ^](http://xmm-catalog.irap.omp.eu/detection/108643304010001)
+* [0884970101: 1 ^](http://xmm-catalog.irap.omp.eu/detection/108849701010001)
+* [0884970201: 1 ^](http://xmm-catalog.irap.omp.eu/detection/108849702010001)
 * 0913390201: 1
 * 0914790101: 1
 * 0914790201: 1
