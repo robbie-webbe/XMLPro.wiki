@@ -28,7 +28,8 @@ MCG-06-30-15
 
 
 MS 2254.9-3712
-
+* [0205390101: 1](http://xmm-catalog.irap.omp.eu/detection/102053901010001)
+* [0748391001: 1](http://xmm-catalog.irap.omp.eu/detection/107483910010001) ?
 
 
 2XMM J123103.2+110648
