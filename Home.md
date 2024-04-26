@@ -14,6 +14,6 @@ Total Workflow
 * [[Creation of feature sets|Features]]
 * [[Cross-testing of feature sets and ML approaches|Machine Learning Approaches]]
 * Optimisation of selected ML method(s)
-* Testing on sample of XMM SSC
+* [[Testing on sample of XMM SSC|Testing Data]]
 * Roll-out to full XMM SSC
 * Application to other observatories
