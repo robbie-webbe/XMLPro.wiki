@@ -8,8 +8,8 @@ Observation ID: Source Number
 
 
 ESO 113-G010
-
-
+* [0103861601: 1](http://xmm-catalog.irap.omp.eu/detection/101038616010001)
+* [0301890101: 1](http://xmm-catalog.irap.omp.eu/detection/103018901010001)
 
 1H 0707-495
 
