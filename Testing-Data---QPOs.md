@@ -20,6 +20,15 @@ RE J1034+396
 
 
 Mrk 766
+* [0096020101: 1](http://xmm-catalog.irap.omp.eu/detection/100960201010001)
+* [0109141301: 1 ^](http://xmm-catalog.irap.omp.eu/detection/101091413010001)
+* [0304030101: 1 ^](http://xmm-catalog.irap.omp.eu/detection/103040301010001)
+* [0304030301: 1 ^](http://xmm-catalog.irap.omp.eu/detection/103040303010001)
+* [0304030401: 1 ^](http://xmm-catalog.irap.omp.eu/detection/103040304010001)
+* [0304030501: 1 ^](http://xmm-catalog.irap.omp.eu/detection/103040305010001)
+* [0304030601: 1](http://xmm-catalog.irap.omp.eu/detection/103040306010001)
+* [0304030701: 1 ^](http://xmm-catalog.irap.omp.eu/detection/103040307010001)
+* [0763790401: 1 ^](http://xmm-catalog.irap.omp.eu/detection/107637904010001)
 
 
 
