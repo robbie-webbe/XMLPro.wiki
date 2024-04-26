@@ -1,4 +1,4 @@
-This page lists the sample of observational data specifically selected for the validation of the quasi-periodic eruption classifier. These samples are taken from the known QPE sources and list the observations and source numbers within those observations related to these objects. Those observations which form a part of this sample as observations of known QPE sources, but do not contain QPEs are marked as ^, and where links are available to the XMMSSC those have been included.
+This page lists the sample of observational data specifically selected for the validation of the quasi-periodic eruption classifier. These samples are taken from the known QPE sources and list the observations and source numbers within those observations related to these objects. Those observations which form a part of this sample, as observations of known QPE sources, but do not contain QPEs are marked as ^, and where links are available to the XMMSSC those have been included.
 
 
 ***
