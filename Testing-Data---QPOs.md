@@ -12,7 +12,21 @@ ESO 113-G010
 * [0301890101: 1](http://xmm-catalog.irap.omp.eu/detection/103018901010001)
 
 1H 0707-495
-
+* [0110890201: 1 ^](http://xmm-catalog.irap.omp.eu/detection/101108902010001)
+* [0148010301: 1 ^](http://xmm-catalog.irap.omp.eu/detection/101480103010001)
+* [0506200201: 1 ^](http://xmm-catalog.irap.omp.eu/detection/105062002010001)
+* [0506200301: 1](http://xmm-catalog.irap.omp.eu/detection/105062003010001)
+* [0506200401: 1 ^](http://xmm-catalog.irap.omp.eu/detection/105062004010001)
+* [0511580101: 1 ^](http://xmm-catalog.irap.omp.eu/detection/105115801010001)
+* [0511580201: 1 ^](http://xmm-catalog.irap.omp.eu/detection/105115802010001)
+* [0511580301: 1 ^](http://xmm-catalog.irap.omp.eu/detection/105115803010001)
+* [0511580401: 1](http://xmm-catalog.irap.omp.eu/detection/105115804010001)
+* [0554710801: 1 ^](http://xmm-catalog.irap.omp.eu/detection/105547108010001)
+* [0653510301: 1 ^](http://xmm-catalog.irap.omp.eu/detection/106535103010001)
+* [0653510401: 1](http://xmm-catalog.irap.omp.eu/detection/106535104010001)
+* [0653510501: 1](http://xmm-catalog.irap.omp.eu/detection/106535105010001)
+* [0653510601: 1 ^](http://xmm-catalog.irap.omp.eu/detection/106535106010001)
+* [0853000101: 1 ^](http://xmm-catalog.irap.omp.eu/detection/108530001010001)
 
 
 RE J1034+396
