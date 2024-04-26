@@ -6,6 +6,7 @@ This page lists the sample of observational data specifically selected for the v
 Observation ID: Source Number
 
 
+
 GSN 069
 * [0657820101: 1 ^](http://xmm-catalog.irap.omp.eu/detection/106578201010001)
 * [0740960101: 1 ^](http://xmm-catalog.irap.omp.eu/detection/107409601010001)
@@ -53,13 +54,22 @@ RX J1301.9+2747
 
 
 
-eRO-QPE1
+XMMSL1 J024916.6-041244
+* [0411980401: 1](http://xmm-catalog.irap.omp.eu/detection/104119804010001)
+* [0891800601: 13 ^](http://xmm-catalog.irap.omp.eu/detection/108918006010013)
 
 
 
+eRO-QPE1 (eRASSU J023147.2-102010)
+* [0861910201: 1](http://xmm-catalog.irap.omp.eu/detection/108619102010001)
+* [0861910301: 1](http://xmm-catalog.irap.omp.eu/detection/108619103010001)
 
-eRO-QPE2
 
+
+eRO-QPE2 (eRASSU J023448.9-441931)
+* [0872390101: 1](http://xmm-catalog.irap.omp.eu/detection/108723901010001)
+* [0883770201: 1](http://xmm-catalog.irap.omp.eu/detection/108938105010001)
+* 0893810501: 1
 
 
 
