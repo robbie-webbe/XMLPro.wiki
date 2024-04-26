@@ -1,4 +1,4 @@
-This page lists the sample of observational data specifically selected for the validation of the quasi-periodic eruption classifier. These samples are taken from the known QPE sources and list the observations and source numbers within those observations related to these objects. Those observations which form a part of this sample as observations of known QPE sources, but do not contain QPEs are marked as ^.
+This page lists the sample of observational data specifically selected for the validation of the quasi-periodic eruption classifier. These samples are taken from the known QPE sources and list the observations and source numbers within those observations related to these objects. Those observations which form a part of this sample as observations of known QPE sources, but do not contain QPEs are marked as ^, and where links are available to the XMMSSC those have been included.
 
 
 ***
@@ -7,7 +7,7 @@ Observation ID: Source Number
 
 
 GSN 069
-* 0657820101: 1 ^
+* [0657820101: 1 ^](http://xmm-catalog.irap.omp.eu/detection/106578201010001)
 * 0740960101: 1 ^
 * 0823680101: 1
 * 0831790701: 1
