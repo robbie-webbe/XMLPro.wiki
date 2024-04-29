@@ -7,12 +7,12 @@ Quasi-Periodic Eruptions
 For this phenomena we test using a combination of observations for QPE and QPO sources, as observations of AGN. This set contains 109 total observations, 34 with eruptions, and 75 without. As this phenomenon is expected to be very rare we also present the F beta score for beta=0.5 to prefer classifiers which have lower false positive scores.
 
 
-Ada Boost              : 0.989, 0.784, 0.778, 0.259, 0.389, 0.556 
-Extra-Trees            : 0.987, 0.922, 0.828, 0.889, 0.857, 0.839
-Gradient Boosting      : 0.992, 0.303, 0.278, 1.000, 0.432, 0.322
-Neural Network         : 0.982, 0.755, 1.000, 0.074, 0.138, 0.286
-Random Forest          : 0.989, 0.765, 0.800, 0.148, 0.250, 0.426
-Support Vector Machine : 0.879, 0.735, 0.000, 0.000, 0.000, 0.000
+* Ada Boost              : 0.989, 0.784, 0.778, 0.259, 0.389, 0.556 
+* Extra-Trees            : 0.987, 0.922, 0.828, 0.889, 0.857, 0.839
+* Gradient Boosting      : 0.992, 0.303, 0.278, 1.000, 0.432, 0.322
+* Neural Network         : 0.982, 0.755, 1.000, 0.074, 0.138, 0.286
+* Random Forest          : 0.989, 0.765, 0.800, 0.148, 0.250, 0.426
+* Support Vector Machine : 0.879, 0.735, 0.000, 0.000, 0.000, 0.000
 
 
 ***
@@ -21,12 +21,12 @@ Quasi-Periodic Oscillations
 For this phenomena we test using a combination of observations for QPO and QPE sources, as observations of AGN. This set contains 109 total observations, 18 with oscillations, and 91 without. As this phenomenon is expected to be very rare we also present the F beta score for beta=0.5 to prefer classifiers which have lower false positive scores.
 
 
-Ada Boost              : 0.517, 0.000, 0.000, 0.000, 0.000, 0.000 
-Extra-Trees            : 0.867, 0.804, 0.000, 0.000, 0.000, 0.000
-Gradient Boosting      : 0.889, 0.814, 0.000, 0.000, 0.000, 0.000
-Neural Network         : 0.909, 0.666, 0.056, 0.056, 0.056, 0.056
-Random Forest          : 0.895, 0.755, 0.294, 0.278, 0.286, 0.291
-Support Vector Machine : 0.814, 0.216, 0.163, 0.833, 0.273, 0.194
+* Ada Boost              : 0.517, 0.000, 0.000, 0.000, 0.000, 0.000 
+* Extra-Trees            : 0.867, 0.804, 0.000, 0.000, 0.000, 0.000
+* Gradient Boosting      : 0.889, 0.814, 0.000, 0.000, 0.000, 0.000
+* Neural Network         : 0.909, 0.666, 0.056, 0.056, 0.056, 0.056
+* Random Forest          : 0.895, 0.755, 0.294, 0.278, 0.286, 0.291
+* Support Vector Machine : 0.814, 0.216, 0.163, 0.833, 0.273, 0.194
 
 
 ***
