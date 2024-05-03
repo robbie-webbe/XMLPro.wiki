@@ -21,12 +21,12 @@ Quasi-Periodic Oscillations
 For this phenomena we test using a combination of observations for QPO and QPE sources, as observations of AGN. This set contains 109 total observations, 18 with oscillations, and 91 without. As this phenomenon is expected to be very rare we also present the F beta score for beta=0.5 to prefer classifiers which have lower false positive scores.
 
 
-* Ada Boost              : 0.517, 0.000, 0.000, 0.000, 0.000, 0.000 
-* Extra-Trees            : 0.867, 0.804, 0.000, 0.000, 0.000, 0.000
-* Gradient Boosting      : 0.889, 0.814, 0.000, 0.000, 0.000, 0.000
-* Neural Network         : 0.909, 0.666, 0.056, 0.056, 0.056, 0.056
-* Random Forest          : 0.895, 0.755, 0.294, 0.278, 0.286, 0.291
-* Support Vector Machine : 0.814, 0.216, 0.163, 0.833, 0.273, 0.194
+* Ada Boost              : 0.783, 0.823, 0.000, 0.000, 0.000, 0.000 
+* Extra-Trees            : 0.813, 0.627, 0.237, 0.500, 0.321, 0.265
+* Gradient Boosting      : 0.821, 0.814, 0.000, 0.000, 0.000, 0.000
+* Neural Network         : 0.650, 0.608, 0.211, 0.444, 0.286, 0.235
+* Random Forest          : 0.817, 0.490, 0.160, 0.444, 0.235, 0.183
+* Support Vector Machine : 0.804, 0.823, 0.000, 0.000, 0.000, 0.000
 
 
 ***
